@@ -10,7 +10,8 @@ import {
     Users,
     X,
     User,
-    Building
+    Building,
+    MessageCircle
 } from "lucide-react";
 
 function MenuItems({ sidebarOpen, setSidebarOpen }) {
@@ -42,6 +43,13 @@ function MenuItems({ sidebarOpen, setSidebarOpen }) {
             hasDropdown: false,
             badge: "12",
         },
+        {
+            icon: MessageCircle,
+            label: "Chat",
+            to: "/dashboard/chat",
+            hasDropdown: false,
+            badge: null,
+        }
     ];
 
     const toggleDropdown = (key) => {

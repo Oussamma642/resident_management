@@ -3,6 +3,7 @@
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\Api\AuthController;
+use App\Http\Controllers\ChatController;
 use App\Http\Controllers\ImmeubleController;
 use App\Http\Controllers\ProprietaireController;
 use App\Http\Controllers\UserController;
@@ -23,6 +24,13 @@ Route::middleware('auth:sanctum')->get('/user', function (Request $request) {
 });
 
 Route::middleware('auth:sanctum')->group(function () {
+
+    // Chat Controller
+
+    // Route::controller(ChatController::class)->group(function(){
+    //     Route::post('/messages', 'message');
+    // });
+
 
     // Immeuble APIs
     Route::controller(ImmeubleController::class)->group(function () {
@@ -61,3 +69,9 @@ Route::middleware('auth:sanctum')->group(function () {
 
 Route::post('/login', [AuthController::class, 'login']);
 Route::post('/register', [AuthController::class, 'register']);
+
+// Testing api:
+ Route::controller(ChatController::class)->group(function(){
+        Route::post('/messages', 'message');
+});
+

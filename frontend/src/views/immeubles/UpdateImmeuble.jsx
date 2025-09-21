@@ -110,7 +110,7 @@ export default function UpdateImmeuble() {
     };
 
     return (
-        <div className="flex items-start sm:items-center justify-center min-h-screen bg-gray-50 p-4 sm:py-8 py-6 sm:pt-8 pt-16">
+        <div className="flex items-start sm:items-center justify-center min-h-screen  p-4 sm:py-8 py-6 sm:pt-8 pt-16">
             <form
                 onSubmit={handleSubmit}
                 className="bg-white p-6 sm:p-8 rounded-lg shadow-md w-full max-w-lg"

@@ -11,6 +11,7 @@ import CreateOwner from "./views/owners/CreateOwner";
 import UpdateOwner from "./views/owners/UpdateOwner";
 import Profile from "./views/profile/Profile";
 import UpdateImmeuble from "./views/immeubles/UpdateImmeuble";
+import Chat from "./views/chat/Chat";
 
 // const {user}=  useStateContext();
 
@@ -69,6 +70,10 @@ const router = createBrowserRouter([
               {
                 path: "profile",
                 element: <Profile/>
+              },
+              {
+                path: "chat",
+                element: <Chat/>
               }
 
             ],
